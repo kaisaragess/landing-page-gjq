@@ -28,7 +28,6 @@ const clientLogos: ClientLogo[] = [
     { name: 'Sentra Kuliner Bogor', src: '/klien-logo/logo-sentra-kuliner-bogos.jfif' },
     { name: 'Tokki Enginerring & Fabrication', src: '/klien-logo/logo-tokki-engineering-and-fabrication.jfif'},
     { name: 'Tom Sushi', src: '/klien-logo/logo-tom-sushi.jfif' },
-    
     { name: 'Sinar Suria Mitragraha', src: '/klien-logo/logo-ssm.webp' },
     { name: 'Urusan Jaga Banda', src: '/klien-logo/logo-ujb.png' },
     { name: 'Kementrian Koordinator PMK', src: '/klien-logo/logo-kemenkopmk.png' },
@@ -36,42 +35,60 @@ const clientLogos: ClientLogo[] = [
 ];
 
 const benefitsData: Benefit[] = [
-    // Baris 1: Manfaat Desain & Bangunan
-    { icon: '👑', title: 'Simbol & Status Elit' },
-    { icon: '🏛️', title: 'Tampilan Megah & Elegan' },
-    { icon: '🛋️', title: 'Tata Ruang Lega' },
-    { icon: '🪑', title: 'Interior Lebih Nyaman' },
-    { icon: '🛡️', title: 'Struktur Lebih Aman' },
-    { icon: '🏠', title: 'Long Lasting Style' },
-    
-    // Baris 2: Detail Teknis
-    { icon: '☀️', title: 'Cahaya Terang Alami' },
-    { icon: '♻️', title: 'Sirkulasi Hybrid' },
-    { icon: '🧱', title: 'Material Berkelas' },
-    { icon: '🏗️', title: 'Fasilitas Lengkap' },
-    { icon: '📐', title: 'Optimalisasi Lahan Kecil & Besar' },
-    { icon: '📊', title: 'Quality Control Berlapis' },
-
-    // Baris 3: Layanan & Gambar Teknis
     { icon: '💬', title: 'Konsultasi Gratis' },
-    { icon: '📝', title: 'Revisi Sampai Puas' },
-    { icon: '💵', title: 'Pembayaran Bertahap' },
     { icon: '🗺️', title: 'Gambar Denah 2D' },
-    { icon: '📦', title: 'Gambar Model 3D' },
-    { icon: '🖼️', title: 'Visual Render Eksterior' },
-    
-    // Baris 4: Output & Jaminan
-    { icon: '🖥️', title: 'Bonus Suggest 3D Visual Interior' },
+    { icon: '🏗️', title: 'Gambar RAB' },
+    { icon: '♻️', title: 'Mendapatkan 3D' },
+    { icon: '🖼️', title: 'Visual Render' },
     { icon: '📄', title: 'Gambar Teknis Arsitektur' },
     { icon: '🔨', title: 'Gambar Teknis Struktur' },
-    { icon: '⚡', title: 'Gambar Teknis Elektrikal Plumbing' },
-    { icon: '🖨️', title: 'Print Out A3 & Softcopy' },
-    { icon: '✅', title: 'Mendapatkan RAB' },
-    
-    // Baris 5: Pelayanan Tambahan
-    { icon: '🎬', title: 'Bonus Video 3D' },
-    { icon: '📞', title: 'Koordinasi Gambar Saat Konstruksi' },
+    { icon: '⚡', title: 'Gambar Teknis MEP' },
+    { icon: '🧱', title: 'Kualiti Kantor Terpercaya' },
+    { icon: '🖨️', title: 'Print Out' },
+    { icon: '🏛️', title: 'Tampilan Fancy' },
+    { icon: '🏠', title: 'Layout Efisien/Fungsional' },
+    { icon: '🪑', title: 'Interior Lebih Baik' },
+    { icon: '🛋️', title: 'Struktur Lebih Aman' },
+    { icon: '📊', title: 'Quality Control Berlapis' },
     { icon: '🛡️', title: 'Garansi Dapat Dibangun' },
+    { icon: '📝', title: 'Revisi Sampai Puas' },
+
+    // // Baris 1: Manfaat Desain & Bangunan
+    // { icon: '👑', title: 'Simbol & Status Elit' },
+    // { icon: '🏛️', title: 'Tampilan Megah & Elegan' },
+    // { icon: '🛋️', title: 'Tata Ruang Lega' },
+    // { icon: '🪑', title: 'Interior Lebih Nyaman' },
+    // { icon: '🛡️', title: 'Struktur Lebih Aman' },
+    // { icon: '🏠', title: 'Long Lasting Style' },
+    
+    // // Baris 2: Detail Teknis
+    // { icon: '☀️', title: 'Cahaya Terang Alami' },
+    // { icon: '♻️', title: 'Sirkulasi Hybrid' },
+    // { icon: '🧱', title: 'Material Berkelas' },
+    // { icon: '🏗️', title: 'Fasilitas Lengkap' },
+    // { icon: '📐', title: 'Optimalisasi Lahan Kecil & Besar' },
+    // { icon: '📊', title: 'Quality Control Berlapis' },
+
+    // // Baris 3: Layanan & Gambar Teknis
+    // { icon: '💬', title: 'Konsultasi Gratis' },
+    // { icon: '📝', title: 'Revisi Sampai Puas' },
+    // { icon: '💵', title: 'Pembayaran Bertahap' },
+    // { icon: '🗺️', title: 'Gambar Denah 2D' },
+    // { icon: '📦', title: 'Gambar Model 3D' },
+    // { icon: '🖼️', title: 'Visual Render Eksterior' },
+    
+    // // Baris 4: Output & Jaminan
+    // { icon: '🖥️', title: 'Bonus Suggest 3D Visual Interior' },
+    // { icon: '📄', title: 'Gambar Teknis Arsitektur' },
+    // { icon: '🔨', title: 'Gambar Teknis Struktur' },
+    // { icon: '⚡', title: 'Gambar Teknis Elektrikal Plumbing' },
+    // { icon: '🖨️', title: 'Print Out A3 & Softcopy' },
+    // { icon: '✅', title: 'Mendapatkan RAB' },
+    
+    // // Baris 5: Pelayanan Tambahan
+    // { icon: '🎬', title: 'Bonus Video 3D' },
+    // { icon: '📞', title: 'Koordinasi Gambar Saat Konstruksi' },
+    // { icon: '🛡️', title: 'Garansi Dapat Dibangun' },
 ];
 
 const features = [
@@ -281,7 +298,7 @@ const HomePage = () => {
 
 
       {/* ================= APA YANG ANDA DAPATKAN SECTION ================= */}
-      <section className="px-8 py-20 w-full bg-gray-50">
+      {/* <section className="px-8 py-20 w-full bg-gray-50">
         <h2 className="text-4xl font-bold text-center mb-16 text-gray-900">
             APA YANG AKAN ANDA DAPATKAN?
         </h2>
@@ -289,19 +306,67 @@ const HomePage = () => {
         <div className="max-w-7xl mx-auto grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-x-4 gap-y-12 text-center">
             
             {benefitsData.map((benefit: Benefit, index: number) => (
-                <div key={index} className="flex flex-col items-center justify-start h-full px-2">
+                <div key={index} className="flex flex-col items-center justify-start h-full px-2"> */}
                     {/* Ikon/Emoji */}
-                    <div className="text-4xl mb-3 text-yellow-700">
+                    {/* <div className="text-4xl mb-3 text-yellow-700">
                         {benefit.icon}
-                    </div>
+                    </div> */}
                     
                     {/* Judul Benefit */}
-                    <p className="text-sm font-semibold text-gray-800 leading-snug">
+                    {/* <p className="text-sm font-semibold text-gray-800 leading-snug">
                         {benefit.title}
                     </p>
                 </div>
             ))}
             
+        </div>
+      </section> */}
+
+      {/* ================= BENEFIT SECTION ================= */}
+      <section className="relative px-8 py-24 w-full bg-gradient-to-b from-gray-50 to-blue-50 overflow-hidden">
+        {/* Decor BG */}
+        <div className="absolute -top-20 -left-20 w-96 h-96 bg-blue-300/30 rounded-full blur-3xl"></div>
+        <div className="absolute -bottom-20 -right-20 w-[500px] h-[500px] bg-yellow-300/20 rounded-full blur-3xl"></div>
+
+        <div className="relative max-w-7xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-center mb-16 text-gray-900">
+            APA YANG AKAN ANDA DAPATKAN?
+          </h2>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+            {benefitsData.map((benefit, index) => (
+              <div
+                key={index}
+                className="group flex flex-col items-center text-center
+                           p-6 rounded-2xl
+                           bg-white/80 backdrop-blur
+                           border border-gray-200
+                           shadow-md
+                           hover:shadow-2xl
+                           hover:-translate-y-2
+                           transition-all duration-300"
+              >
+                {/* Icon */}
+                <div 
+                  className="w-10 h-10 mb-4 rounded-full
+                             bg-gradient-to-br from-blue-500 to-blue-700
+                             flex items-center justify-center
+                             text-3xl text-white
+                             shadow-lg
+                             group-hover:scale-110
+                             transition-transform"
+                >
+                  {benefit.icon}
+              </div>
+
+              {/* Title */}
+                <p className="text-sm font-semibold text-gray-800 leading-snug
+                              group-hover:text-blue-600 transition-colors">
+                  {benefit.title}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
       

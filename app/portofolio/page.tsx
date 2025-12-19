@@ -50,7 +50,7 @@ const PortfolioPage = () => {
 
                 {/* PORTFOLIO GRID SECTION */}
                 <main className="container mx-auto py-16 px-4">
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mx-30">
                         
                         {/* Mapping data portofolio */}
                         {projects.map((proyek: ProjectData) => (
@@ -104,9 +104,9 @@ const PortfolioPage = () => {
                                     </div>
 
                                     {/* Deskripsi Singkat */}
-                                    <p className="text-sm text-gray-700 mb-4 line-clamp-3 grow">
+                                    {/* <p className="text-sm text-gray-700 mb-4 line-clamp-3 grow">
                                         {proyek.deskripsi}
-                                    </p>
+                                    </p> */}
 
                                     {/* META DATA */}
                                     <div className="border-t pt-4 text-sm text-gray-600 space-y-1">

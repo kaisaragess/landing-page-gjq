@@ -94,7 +94,7 @@ const DetailModal = ({ proyek, isOpen, onClose }: DetailModalProps) => {
                 {/* Tombol Tutup */}
                 <button
                     onClick={onClose}
-                    className="absolute top-4 right-4 lg:right-auto lg:left-[calc(35%)] xl:left-[calc(30%)] text-gray-800 hover:text-red-600 z-50 p-1 bg-white rounded-full shadow-lg transition-colors duration-200"
+                    className="absolute top-2 right-10 lg:right-auto lg:left-[calc(35%)] xl:left-[calc(94%)] text-white hover:text-white hover:bg-red-700 z-999 bg-red-500 rounded-full shadow-lg transition-colors duration-200"
                     aria-label="Tutup Detail Proyek"
                     title="Tutup"
                 >
@@ -155,7 +155,7 @@ const DetailModal = ({ proyek, isOpen, onClose }: DetailModalProps) => {
                     <div className="lg:w-5/12 p-6 lg:overflow-y-auto max-h-full">
                         
                         {/* Status Label */}
-                        <div className={`text-center py-2 px-4 rounded-full font-extrabold text-sm mb-6 uppercase tracking-wider ${statusClasses} shadow-md`}>
+                        <div className={`text-center py-2 px-6 rounded-full font-extrabold text-sm my-7 uppercase tracking-wider ${statusClasses} shadow-md`}>
                             STATUS: {proyek.status}
                         </div>
 
